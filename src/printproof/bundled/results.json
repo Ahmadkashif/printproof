@@ -1,0 +1,158 @@
+{
+ "total": {
+  "faults": 247,
+  "found": 228,
+  "simple": 156,
+  "claim": 246,
+  "good": 450,
+  "good_flagged": 0,
+  "simple_good_flagged": 16,
+  "partly": 10,
+  "files": 1243
+ },
+ "sets": [
+  {
+   "name": "veraPDF, part 2 rules",
+   "faults": 98,
+   "found": 91,
+   "simple": 63,
+   "claim": 97,
+   "good": 190,
+   "good_flagged": 0,
+   "simple_good_flagged": 6,
+   "partly": 4,
+   "files": 481
+  },
+  {
+   "name": "veraPDF, part 1 rules",
+   "faults": 34,
+   "found": 31,
+   "simple": 10,
+   "claim": 34,
+   "good": 260,
+   "good_flagged": 0,
+   "simple_good_flagged": 10,
+   "partly": 2,
+   "files": 564
+  },
+  {
+   "name": "Isartor, part 1 rules",
+   "faults": 115,
+   "found": 106,
+   "simple": 83,
+   "claim": 115,
+   "good": 0,
+   "good_flagged": 0,
+   "simple_good_flagged": 0,
+   "partly": 4,
+   "files": 198
+  }
+ ],
+ "checks": [
+  {
+   "check": "font",
+   "title": "A font is not in the file",
+   "faults": 12,
+   "found": 11,
+   "simple": 8
+  },
+  {
+   "check": "letters",
+   "title": "Some letters have no shape",
+   "faults": 8,
+   "found": 7,
+   "simple": 0
+  },
+  {
+   "check": "widths",
+   "title": "Letter widths don't match the font",
+   "faults": 7,
+   "found": 3,
+   "simple": 0
+  },
+  {
+   "check": "colour",
+   "title": "Colours are not defined",
+   "faults": 65,
+   "found": 60,
+   "simple": 26
+  },
+  {
+   "check": "transparency",
+   "title": "See-through parts have no colour space to mix in",
+   "faults": 21,
+   "found": 21,
+   "simple": 15
+  },
+  {
+   "check": "overprint",
+   "title": "Overprinting may drop colours",
+   "faults": 2,
+   "found": 2,
+   "simple": 2
+  },
+  {
+   "check": "spot",
+   "title": "Spot colours don't agree",
+   "faults": 3,
+   "found": 3,
+   "simple": 1
+  },
+  {
+   "check": "device",
+   "title": "The file changes the printer's own settings",
+   "faults": 10,
+   "found": 9,
+   "simple": 9
+  },
+  {
+   "check": "image",
+   "title": "An image may be swapped or smoothed",
+   "faults": 7,
+   "found": 6,
+   "simple": 5
+  },
+  {
+   "check": "outside",
+   "title": "Part of the page comes from elsewhere",
+   "faults": 8,
+   "found": 8,
+   "simple": 8
+  },
+  {
+   "check": "hidden",
+   "title": "A note or field won't print",
+   "faults": 15,
+   "found": 15,
+   "simple": 15
+  },
+  {
+   "check": "undrawn",
+   "title": "A note or field has no fixed look",
+   "faults": 21,
+   "found": 21,
+   "simple": 18
+  },
+  {
+   "check": "media",
+   "title": "It has sound, film or 3D",
+   "faults": 14,
+   "found": 8,
+   "simple": 8
+  },
+  {
+   "check": "script",
+   "title": "It runs actions or scripts",
+   "faults": 52,
+   "found": 52,
+   "simple": 39
+  },
+  {
+   "check": "locked",
+   "title": "The file is locked or encrypted",
+   "faults": 2,
+   "found": 2,
+   "simple": 2
+  }
+ ]
+}
