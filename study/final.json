@@ -1,0 +1,472 @@
+{
+ "Isartor test files": {
+  "files": 198,
+  "not opened": 0,
+  "partly read": 4,
+  "faults": 115,
+  "found": 106,
+  "simple found": 83,
+  "claim says fine": 115,
+  "other files": 83,
+  "other flagged": 1,
+  "simple other flagged": 0,
+  "by check": {
+   "locked": [
+    1,
+    1,
+    1
+   ],
+   "colour": [
+    25,
+    24,
+    19
+   ],
+   "image": [
+    3,
+    3,
+    3
+   ],
+   "outside": [
+    4,
+    4,
+    4
+   ],
+   "device": [
+    7,
+    7,
+    7
+   ],
+   "font": [
+    8,
+    8,
+    7
+   ],
+   "letters": [
+    4,
+    4,
+    0
+   ],
+   "widths": [
+    3,
+    1,
+    0
+   ],
+   "media": [
+    11,
+    5,
+    5
+   ],
+   "hidden": [
+    5,
+    5,
+    5
+   ],
+   "undrawn": [
+    5,
+    5,
+    3
+   ],
+   "script": [
+    39,
+    39,
+    29
+   ]
+  },
+  "mistakes": [
+   [
+    "isartor-6-2-2-t01-fail-a",
+    "missed colour",
+    [],
+    []
+   ],
+   [
+    "isartor-6-2-2-t02-fail-a",
+    "fails another rule",
+    [
+     "colour: RGB (screen) colours in a drawing, with no colour profile to go by"
+    ],
+    []
+   ],
+   [
+    "isartor-6-3-6-t01-fail-b",
+    "missed widths",
+    [
+     "letters: ArialMT"
+    ],
+    []
+   ],
+   [
+    "isartor-6-3-6-t01-fail-c",
+    "missed widths",
+    [
+     "letters: ArialMT-Identity-H"
+    ],
+    []
+   ],
+   [
+    "isartor-6-5-2-t01-fail-b",
+    "missed media",
+    [],
+    []
+   ],
+   [
+    "isartor-6-5-2-t01-fail-d",
+    "missed media",
+    [],
+    []
+   ],
+   [
+    "isartor-6-5-2-t01-fail-e",
+    "missed media",
+    [],
+    []
+   ],
+   [
+    "isartor-6-5-2-t01-fail-f",
+    "missed media",
+    [],
+    []
+   ],
+   [
+    "isartor-6-5-2-t01-fail-h",
+    "missed media",
+    [],
+    []
+   ],
+   [
+    "isartor-6-5-2-t02-fail-a",
+    "missed media",
+    [],
+    []
+   ]
+  ],
+  "extra": [
+   [
+    "isartor-6-2-3-4-t01-fail-a",
+    "spot: the ink Cy has no recipe",
+    "spot: the ink K has no recipe",
+    "spot: the ink Ma has no recipe",
+    "spot: the ink Ye has no recipe"
+   ],
+   [
+    "isartor-6-3-4-t01-fail-f",
+    "undrawn: a form field has a drawing of the wrong kind"
+   ],
+   [
+    "isartor-6-3-6-t01-fail-b",
+    "letters: ArialMT"
+   ],
+   [
+    "isartor-6-3-6-t01-fail-c",
+    "letters: ArialMT-Identity-H"
+   ],
+   [
+    "isartor-6-5-2-t02-fail-b",
+    "undrawn: a Movie note has no drawing of its own"
+   ],
+   [
+    "isartor-6-6-1-t01-fail-c",
+    "undrawn: a Movie note has no drawing of its own",
+    "media: a film"
+   ],
+   [
+    "isartor-6-6-1-t02-fail-c",
+    "undrawn: a Movie note has no drawing of its own",
+    "media: a film"
+   ],
+   [
+    "isartor-6-6-1-t03-fail-c",
+    "undrawn: a Movie note has no drawing of its own",
+    "media: a film"
+   ],
+   [
+    "isartor-6-6-1-t04-fail-c",
+    "undrawn: a Movie note has no drawing of its own",
+    "media: a film"
+   ],
+   [
+    "isartor-6-9-t02-fail-a",
+    "undrawn: a form field has a drawing of the wrong kind"
+   ],
+   [
+    "isartor-6-9-t02-fail-b",
+    "undrawn: a form field has a drawing of the wrong kind"
+   ]
+  ]
+ },
+ "PDF_A-1b": {
+  "files": 564,
+  "not opened": 0,
+  "partly read": 2,
+  "faults": 34,
+  "found": 31,
+  "simple found": 10,
+  "claim says fine": 34,
+  "other files": 530,
+  "other flagged": 2,
+  "simple other flagged": 10,
+  "by check": {
+   "colour": [
+    23,
+    21,
+    2
+   ],
+   "image": [
+    1,
+    1,
+    0
+   ],
+   "outside": [
+    2,
+    2,
+    2
+   ],
+   "widths": [
+    1,
+    0,
+    0
+   ],
+   "undrawn": [
+    5,
+    5,
+    4
+   ],
+   "script": [
+    2,
+    2,
+    2
+   ]
+  },
+  "mistakes": [
+   [
+    "6-1-12-t10-fail-a",
+    "fails another rule",
+    [
+     "letters: AdobeGothicStd-Bold"
+    ],
+    []
+   ],
+   [
+    "6-2-2-t02-fail-a",
+    "fails another rule",
+    [
+     "colour: black and grey in text, with no colour profile to go by"
+    ],
+    []
+   ],
+   [
+    "6-2-3-3-t01-fail-u",
+    "missed colour",
+    [],
+    []
+   ],
+   [
+    "6-2-3-3-t01-fail-v",
+    "missed colour",
+    [],
+    []
+   ],
+   [
+    "6-3-6-t01-fail-a",
+    "missed widths",
+    [],
+    []
+   ]
+  ],
+  "extra": [
+   [
+    "6-6-2-t01-fail-a",
+    "undrawn: a form field has a drawing of the wrong kind"
+   ]
+  ]
+ },
+ "PDF_A-2b": {
+  "files": 481,
+  "not opened": 0,
+  "partly read": 4,
+  "faults": 98,
+  "found": 91,
+  "simple found": 63,
+  "claim says fine": 97,
+  "other files": 383,
+  "other flagged": 2,
+  "simple other flagged": 12,
+  "by check": {
+   "locked": [
+    1,
+    1,
+    1
+   ],
+   "transparency": [
+    21,
+    21,
+    15
+   ],
+   "font": [
+    4,
+    3,
+    1
+   ],
+   "letters": [
+    4,
+    3,
+    0
+   ],
+   "widths": [
+    3,
+    2,
+    0
+   ],
+   "overprint": [
+    2,
+    2,
+    2
+   ],
+   "colour": [
+    17,
+    15,
+    5
+   ],
+   "spot": [
+    3,
+    3,
+    1
+   ],
+   "device": [
+    3,
+    2,
+    2
+   ],
+   "image": [
+    3,
+    2,
+    2
+   ],
+   "outside": [
+    2,
+    2,
+    2
+   ],
+   "media": [
+    3,
+    3,
+    3
+   ],
+   "hidden": [
+    10,
+    10,
+    10
+   ],
+   "undrawn": [
+    11,
+    11,
+    11
+   ],
+   "script": [
+    11,
+    11,
+    8
+   ]
+  },
+  "mistakes": [
+   [
+    "6-2-11-4-1-t01-fail-a",
+    "missed font",
+    [],
+    [
+     "the letters of the font TrajanPro-Regular"
+    ]
+   ],
+   [
+    "6-2-11-5-t01-fail-c",
+    "missed widths",
+    [],
+    []
+   ],
+   [
+    "6-2-11-8-t01-fail-b",
+    "missed letters",
+    [],
+    []
+   ],
+   [
+    "6-2-3-t01-fail-b",
+    "fails another rule",
+    [
+     "colour: RGB (screen) colours in a drawing, with no colour profile to go by"
+    ],
+    []
+   ],
+   [
+    "6-2-4-3-t01-fail-s",
+    "missed colour",
+    [],
+    []
+   ],
+   [
+    "6-2-4-3-t01-fail-t",
+    "missed colour",
+    [],
+    []
+   ],
+   [
+    "6-2-5-t03-fail-b",
+    "missed device",
+    [],
+    []
+   ],
+   [
+    "6-2-5-t04-fail-a",
+    "fails another rule",
+    [
+     "device: its own printing screen (halftone)"
+    ],
+    []
+   ],
+   [
+    "6-2-8-1-t03-fail-a",
+    "missed image",
+    [],
+    []
+   ]
+  ],
+  "extra": [
+   [
+    "6-2-11-5-t01-fail-f",
+    "letters: AboriginalSerif"
+   ],
+   [
+    "6-3-2-t01-fail-r",
+    "media: a film"
+   ],
+   [
+    "6-3-2-t01-fail-t",
+    "media: a media player"
+   ],
+   [
+    "6-3-2-t01-fail-x",
+    "media: a 3D model"
+   ],
+   [
+    "6-3-3-t01-fail-r",
+    "media: a film"
+   ],
+   [
+    "6-3-3-t01-fail-t",
+    "media: a media player"
+   ],
+   [
+    "6-3-3-t01-fail-x",
+    "media: a 3D model"
+   ],
+   [
+    "6-4-2-t01-fail-b",
+    "font: Times-Roman"
+   ],
+   [
+    "6-5-1-t01-fail-c",
+    "media: a film"
+   ]
+  ]
+ }
+}
